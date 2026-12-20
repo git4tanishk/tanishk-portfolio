@@ -172,7 +172,7 @@ export const PROJECTS: ProjectItem[] = [
       { label: 'Streamlit', icon: 'streamlit' },
     ],
     liveDemoUrl: 'https://retail-ai-assistant-tanishk.streamlit.app/',
-    githubUrl: 'https://github.com/git4tanishk',
+    githubUrl: 'https://github.com/git4tanishk/retail-ai-assistant',
     architecture: {
       problem: 'LLM hallucinations and unverified policy answers on internal IT queries.',
       pipeline:
@@ -198,7 +198,7 @@ export const PROJECTS: ProjectItem[] = [
       { label: 'Streamlit', icon: 'streamlit' },
     ],
     liveDemoUrl: 'https://multi-agent-research-tanishk.streamlit.app/',
-    githubUrl: 'https://github.com/git4tanishk',
+    githubUrl: 'https://github.com/git4tanishk/multi-agent-research',
     architecture: {
       problem:
         'High latency and runaway token costs in sequential multi-step web research agents.',
@@ -223,7 +223,7 @@ export const PROJECTS: ProjectItem[] = [
       { label: 'Pandas', icon: 'pandas' },
     ],
     liveDemoUrl: 'https://git4tanishk.github.io/FoodToxicant-Dashboard/',
-    githubUrl: 'https://github.com/git4tanishk',
+    githubUrl: 'https://github.com/git4tanishk/ToxiView',
     architecture: {
       problem:
         'Manual literature screening across thousands of toxicology abstracts is slow and error-prone.',
